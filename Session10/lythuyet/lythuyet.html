@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #content{
+        display: flex;
+        border: 2px solid;
+        justify-content: space-evenly;
+        align-items: flex-start;
+        /* flex-wrap: wrap; */
+        height:500px;
+        /* align-content:end ; */
+        gap:50px;
+    }
+    /* div{
+        margin: 30px;
+    } */
+    /* .item1{
+        flex:3;
+    
+    }    
+    .item2{}
+    .item3{
+        flex:1;
+    } */
+     .item3{
+        order:-1;
+     }
+</style>
+<body>
+    <main id="content">
+        <div class="item1" style=" background-color: brown;">con1</div>
+        <div class="item2" style=" background-color: rgb(255, 0, 157);">con2</div>
+        <div class="item3" style=" background-color: rgb(0, 255, 47);">con3</div>
+    </main>
+</body>
+</html>
